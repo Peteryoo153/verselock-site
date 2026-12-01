@@ -13,5 +13,5 @@ p,li{margin:0 0 10px}
 nav{margin:20px 0 0;display:flex;gap:20px;flex-wrap:wrap}
 a{color:var(--accent);text-underline-offset:3px}
 .button{display:inline-block;margin:6px 0 4px;padding:12px 20px;border-radius:14px;background:var(--ink);color:var(--paper);text-decoration:none;font-size:15px}
-.mark{width:44px;height:44px}
+.mark{width:30px;height:51px;display:block}
 footer{margin-top:56px;color:var(--muted);font-size:13px}
